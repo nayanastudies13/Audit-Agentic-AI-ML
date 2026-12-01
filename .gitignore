@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+uploads/
+node_modules/
+data/
+outputs/
+reports/*.docx
+/qc

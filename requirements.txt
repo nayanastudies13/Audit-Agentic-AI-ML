@@ -1,0 +1,12 @@
+pandas
+numpy
+openpyxl
+scikit-learn
+joblib
+python-docx
+python-dotenv
+google-genai
+fastapi
+uvicorn[standard]
+python-multipart
+pymongo==4.8.0
